@@ -2,7 +2,6 @@
 current SWE major<br>super duper bad coder
 
 ## me:
-> [!IMPORTANT]
 > @zopac on discord
 
 # stats:
