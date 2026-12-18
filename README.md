@@ -4,12 +4,15 @@
 
 ## social:
 - $\color{#bd93f9}{\text{@zopac on discord}}$
+- $\color{#bd93f9}{\text{neepmans on minecraft}}$
 
 # langs:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
-# old projects:
-- 
+# projects:
+- [rathack](https://github.com/TheCollecting/scrip) (1k+ users, private src)
+- [freemanatee client](https://github.com/freethemanatee/freemanatee-client) (old)
+- various skyblock "mods"
 
 # github stats:
 ![](https://streak-stats.demolab.com/?user=rathackuser&theme=dracula&hide_border=false)<br/>
