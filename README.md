@@ -1,8 +1,8 @@
 # who am i:
-current SWE major<br>super duper bad coder
+$\color{#bd93f9}{\text{current SWE major<br>super duper bad coder}}$
 
 ## me:
-> @zopac on discord
+$\color{#bd93f9}{\text{@zopac on discord}}$
 
 # stats:
 ![](https://streak-stats.demolab.com/?user=rathackuser&theme=dracula&hide_border=false)<br/>
