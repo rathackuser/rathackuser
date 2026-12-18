@@ -12,7 +12,8 @@
 # projects:
 - [rathack](https://github.com/TheCollecting/scrip) (1k+ users, private src)
 - [freemanatee client](https://github.com/freethemanatee/freemanatee-client) (old)
-- various skyblock "mods"
+- [client](https://github.com/amogus-client) (old)
+- [various skyblock "mods"](https://github.com/blackpeopleassociation)
 
 # stats:
 ![](https://streak-stats.demolab.com/?user=rathackuser&theme=dracula&hide_border=false)<br/>
