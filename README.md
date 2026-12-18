@@ -14,9 +14,8 @@
 - [freemanatee client](https://github.com/freethemanatee/freemanatee-client) (old)
 - various skyblock "mods"
 
-# github stats:
+# stats:
 ![](https://streak-stats.demolab.com/?user=rathackuser&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rathackuser&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 # github alts:
 - [zopac](https://github.com/zopac) (hidden)
